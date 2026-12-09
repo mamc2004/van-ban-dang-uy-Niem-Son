@@ -1,0 +1,18 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "van-ban-dang-uy-niem-son",
+  "version": "1.0.0",
+  "description": "Bộ Master Agent, Agent chuyên trách và Skill soạn thảo, thẩm định, xuất DOCX văn bản cho chuyên viên các cơ quan tham mưu, giúp việc Đảng ủy xã Niêm Sơn theo Quy định 399-QĐ/TW, Hướng dẫn 05-HD/VPTW, Quy định 298-QĐ/TW và Quy định 299-QĐ/TW.",
+  "author": {
+    "name": "Đảng ủy xã Niêm Sơn"
+  },
+  "keywords": [
+    "van-ban-dang",
+    "dang-uy-cap-xa",
+    "niem-son",
+    "quy-dinh-399",
+    "huong-dan-05",
+    "quy-dinh-298",
+    "quy-dinh-299"
+  ]
+}
